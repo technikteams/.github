@@ -48,7 +48,7 @@ Dazu gehören **Mail, Chat und Passwörter** unter eigener Adresse. Anmelden mus
 
 ## Wo wir stehen
 
-**🚧 Geschlossene Beta.** Die App steht im Stand `v0.1.0-beta.2`. Neue Teams kommen zurzeit nur auf Einladung dazu.
+**🚧 Geschlossene Beta.** Neue Teams kommen zurzeit nur auf Einladung dazu.
 
 Wenn euer Technikteam Interesse hat, meldet euch über **[technikteams.de](https://technikteams.de/#join)**: Eine kurze Mail genügt.
 
