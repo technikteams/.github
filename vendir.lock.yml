@@ -2,11 +2,11 @@ apiVersion: vendir.k14s.io/v1alpha1
 directories:
 - contents:
   - git:
-      commitTitle: 'fix: Rechtehinweis ohne Paket, flake check gleich npm run check,
-        Marke 4.1.1...'
-      sha: f428c9014a610675be0209bb3647eab2c92ec14c
+      commitTitle: 'fix: Schrift-Herkunft gepinnt, Amber-Flächen und Logo-Verbote
+        dokumentiert, Marke 4.1.2 (#24)...'
+      sha: a68d0758ecd2fcf2be33e001a05cbc86f164f175
       tags:
-      - v4.1.1
+      - v4.1.2
     path: .
   path: external/brand
 kind: LockConfig
