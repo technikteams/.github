@@ -1,0 +1,10 @@
+Rechte an den Inhalten von technikteams.de
+
+Copyright 2026 Nils Rypalla
+
+Alle Rechte liegen bei Nils Rypalla, dem Betreiber von technikteams.de; eine offene Lizenz ist nicht
+erteilt. Innerhalb der Organisation technikteams dürfen diese Inhalte frei genutzt, eingebunden und
+angepasst werden.
+
+Teile aus Open Conventions und anderes Material Dritter behalten ihre eigenen Lizenzen; die
+REUSE.toml des jeweiligen Repositorys oder Releases nennt sie.

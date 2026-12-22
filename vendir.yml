@@ -8,10 +8,10 @@ directories:
       - path: .
         git:
           url: https://github.com/technikteams/brand.git
-          ref: v4.1.1
+          ref: v5.0.0
         includePaths:
-          - dist/logo/svg/technikteams-logo-horizontal-light.svg
-          - dist/logo/svg/technikteams-logo-horizontal-dark.svg
-          - dist/fonts/OFL-montserrat.txt
+          - dist/logo/svg/technikteams-logo-horizontal-color-on-light.svg
+          - dist/logo/svg/technikteams-logo-horizontal-color-on-dark.svg
+          - dist/fonts/ofl-montserrat.txt
         legalPaths: []
         newRootPath: dist

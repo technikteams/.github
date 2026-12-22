@@ -13,8 +13,9 @@ external/brand/         Unveränderte Dateien aus einem Release von brand, per v
 vendir.yml              Welche Dateien aus welchem Release (nur freigegebene, kein Manifest)
 vendir.lock.yml         Der genaue Commit des Releases
 renovate.json           Renovate hebt das Release-Tag und holt die Dateien neu
-scripts/check           Prüftor: jede im Profil verlinkte Datei existiert
-flake.nix               Werkzeuge: gh und vendir
+scripts/check           Prüftor: verlinkte Dateien und Lizenzen
+REUSE.toml, LICENSES/   Lizenz jeder Datei
+flake.nix               Werkzeuge: gh, vendir und reuse
 docs/plan.md            Umfang, Quellen und Prüfstand
 ```
 
@@ -43,18 +44,21 @@ Werkzeugen aus der Flake (`nix develop` oder direnv) und Lesezugriff auf `brand`
 ```sh
 # Tag in vendir.yml ändern, dann:
 vendir sync      # Dateien und vendir.lock.yml erneuern
-scripts/check    # jede im Profil verlinkte Datei vorhanden?
+scripts/check    # verlinkte Dateien vorhanden, Lizenzen vollständig?
 ```
 
 Eine weitere Datei kommt nur nach ausdrücklicher Freigabe in `includePaths`.
 
-Logo-Dateien niemals von Hand ändern. `light` und `dark` bezeichnen den
-Hintergrund. Die Einbindung verwendet die Original-SVGs einschließlich ihres
+Logo-Dateien niemals von Hand ändern. `on-light` und `on-dark` bezeichnen
+den Hintergrund. Die Einbindung verwendet die Original-SVGs einschließlich ihres
 Schutzraums.
 
-Die Markenrechte bleiben bestehen. Dieses Repository vergibt keine offene
-Lizenz für die Logos; die Logo-Wortmarke basiert auf Montserrat. Die zugehörige
-SIL Open Font License liegt unter [external/brand/fonts/OFL-montserrat.txt](external/brand/fonts/OFL-montserrat.txt).
+Alle Rechte an der Marke bleiben vorbehalten; das unveränderte Logo darf zeigen,
+wer auf technikteams.de verweist
+([Lizenztext](LICENSES/LicenseRef-Technikteams-Brand.txt)). Die Logo-Wortmarke
+basiert auf Montserrat. Die zugehörige SIL Open Font License liegt unter
+[external/brand/fonts/ofl-montserrat.txt](external/brand/fonts/ofl-montserrat.txt).
+`REUSE.toml` nennt die Lizenz jeder Datei.
 
 ## Auf GitHub anzeigen
 
