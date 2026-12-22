@@ -2,11 +2,10 @@ apiVersion: vendir.k14s.io/v1alpha1
 directories:
 - contents:
   - git:
-      commitTitle: 'fix: Rechtehinweis ohne Paket, flake check gleich npm run check,
-        Marke 4.1.1...'
-      sha: f428c9014a610675be0209bb3647eab2c92ec14c
+      commitTitle: 'chore(release): 5.0.0 (#29)...'
+      sha: bf0e1e8887b5a371ee19fac7407626619667a465
       tags:
-      - v4.1.1
+      - v5.0.0
     path: .
   path: external/brand
 kind: LockConfig

@@ -19,6 +19,7 @@
             pkgs.gh
             # external/: vendir sync of the approved brand files (handbook CODE-8)
             pkgs.vendir
+            pkgs.reuse
           ];
         };
       });

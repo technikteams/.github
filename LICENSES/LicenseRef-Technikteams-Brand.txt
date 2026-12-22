@@ -1,0 +1,22 @@
+Rechte an der Marke technikteams.de
+
+Copyright 2026 Nils Rypalla
+
+Alle Rechte am Namen technikteams.de, an den Logos, Icons und Bildern und an der übrigen Gestaltung
+dieser Marke liegen bei Nils Rypalla, dem Betreiber von technikteams.de; eine offene Lizenz ist nicht
+erteilt.
+
+Ohne Rückfrage erlaubt ist nur:
+
+- Die Organisation technikteams nutzt die Marke in ihren eigenen Produkten, Repositorys und
+  Unterlagen.
+- Jede Person darf das unveränderte Logo zeigen, um auf technikteams.de zu verweisen, etwa in einem
+  Bericht, in einem Vortrag oder als Link. Es darf dabei nicht so wirken, als stamme das Angebot von
+  technikteams.de oder werde davon unterstützt.
+
+Jede andere Nutzung braucht die Zustimmung von Nils Rypalla, besonders ein verändertes Logo, die Nutzung
+als eigenes Zeichen und der Verkauf.
+
+Schriften und anderes Material Dritter behalten ihre eigenen Lizenzen; die REUSE.toml des jeweiligen
+Repositorys oder Releases nennt sie. Atkinson Hyperlegible Next und Montserrat stehen unter der SIL Open
+Font License 1.1.
